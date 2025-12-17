@@ -1,0 +1,12 @@
+node_modules/
+.env
+uploads/
+Database/picture/
+.DS_Store
+npm-debug.log
+yarn-error.log
+dist/
+build/
+*.log
+package-lock.json
+.vscode/
